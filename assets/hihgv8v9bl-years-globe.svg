@@ -1,0 +1,11 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Globe">
+<path id="Vector" d="M32 18C32 25.732 25.732 32 18 32C10.268 32 4 25.732 4 18C4 10.268 10.268 4 18 4C25.732 4 32 10.268 32 18Z" stroke-width="2" stroke="#25215F"/>
+<path id="Vector_2" d="M24.5 18C24.5 25.732 21.5899 32 18 32C14.4101 32 11.5 25.732 11.5 18C11.5 10.268 14.4101 4 18 4C21.5899 4 24.5 10.268 24.5 18Z" stroke-width="2" stroke="#25215F"/>
+<g id="Vector_3">
+<path d="M4.5 13.5H31.5ZM4.5 22.5H31.5Z" fill="black"/>
+<path d="M4.5 13.5H31.5M4.5 22.5H31.5" stroke-width="2" stroke="#25215F"/>
+</g>
+<path id="Vector_4" d="M31 9C33.2091 9 35 7.20914 35 5C35 2.79086 33.2091 1 31 1C28.7909 1 27 2.79086 27 5C27 7.20914 28.7909 9 31 9Z" fill="#E31F26"/>
+</g>
+</svg>

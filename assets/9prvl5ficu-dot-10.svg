@@ -1,0 +1,16 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Dot">
+<circle cx="5" cy="5" r="5" fill="url(#paint0_linear_0_21)"/>
+<circle cx="5" cy="5" r="5" fill="url(#paint1_linear_0_21)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_21" x1="0" y1="5" x2="10" y2="5" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E31F26"/>
+<stop offset="1" stop-color="#322C5A"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_21" x1="5.63312" y1="-4.03846" x2="8.07077" y2="9.68329" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E31F26"/>
+<stop offset="1" stop-color="#913A9C"/>
+</linearGradient>
+</defs>
+</svg>
